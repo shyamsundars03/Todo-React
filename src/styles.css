@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #353739;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.app {
+  width: 100%;
+  max-width: 600px;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: -100px; /* Pulls the container up slightly */
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #000000;
+  font-size: 2rem;
+}
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+/* .todo-form input:focus {
+  outline: none;
+  border-color: #000000;
+} */
+
+.error-input {
+  border-color: #e74c3c !important;
+}
+
+.todo-form button {
+  padding: 12px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.todo-form button:hover {
+  background-color: #2980b9;
+}
+
+.error-message {
+  color: #e74c3c;
+  margin: -10px 0 15px 0;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.todo-list {
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 10px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.todo-item:hover {
+  background-color: #e9ecef;
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  color: #95a5a6;
+}
+
+.todo-item input[type="checkbox"] {
+  margin-right: 15px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.todo-item span {
+  flex: 1;
+  font-size: 1rem;
+  color: #2c3e50;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.todo-actions button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+.todo-item button.save-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+.todo-item button.save-btn {
+  background-color: #2ecc71; 
+  color: white;
+}
+.todo-item button.save-btn:hover {
+  background-color: #27ae60;
+}
+.todo-actions button:first-child {
+  background-color: #f39c12;
+  color: white;
+}
+
+.todo-actions button:first-child:hover {
+  background-color: #e67e22;
+}
+
+.todo-actions button:last-child {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.todo-actions button:last-child:hover {
+  background-color: #c0392b;
+}
+
+/* Edit mode styling */
+.todo-item input[type="text"] {
+  flex: 1;
+  padding: 8px 12px;
+  border: 2px solid #000000;
+  border-radius: 6px;
+  margin-right: 10px;
+}
+/* Add these styles to your existing CSS */
+.disabled-btn {
+  opacity: 0.5;
+  cursor: not-allowed !important;
+  background-color: #bdc3c7 !important;
+}
+
+.disabled-btn:hover {
+  background-color: #bdc3c7 !important;
+}
